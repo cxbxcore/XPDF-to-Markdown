@@ -2,7 +2,9 @@
 
 **English** · [Español](README.md)
 
-A Windows desktop app that converts PDF files to Markdown (.md) through a simple graphical interface, with no terminal needed. It is built on Microsoft's [MarkItDown](https://github.com/microsoft/markitdown): this repository is a fork of MarkItDown with the `app_gui.py` desktop app and its Windows installer added.
+![XPDF to Markdown](assets/screenshot.png)
+
+A Windows desktop app that converts PDF files to Markdown (.md) through a simple graphical interface, with no terminal needed. It is based on Microsoft's [MarkItDown](https://github.com/microsoft/markitdown), with minimal changes to the original project: the `app_gui.py` desktop app and its Windows installer were added.
 
 ## What it does
 
@@ -48,11 +50,12 @@ python app_gui.py
 - `app_gui.py` — the XPDF to Markdown desktop app (graphical interface).
 - `installer.iss` — Windows installer script (Inno Setup).
 - `dist-installer/` — compiled Windows installer.
+- `assets/screenshot.png` — app screenshot.
 - `packages/` — the MarkItDown library source (document-to-Markdown conversion).
 
 ## License
 
-MIT. See the [LICENSE](LICENSE) file. MarkItDown is a Microsoft project; this desktop app was added on top of its code.
+MIT. See the [LICENSE](LICENSE) file. MarkItDown is a Microsoft project; this desktop app was added on top of its code, keeping its attribution and license.
 
 ## Author
 
